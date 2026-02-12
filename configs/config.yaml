@@ -1,0 +1,27 @@
+server:
+  port: 8080
+  mode: debug
+  read_timeout: 60s
+  write_timeout: 60s
+
+database:
+  host: localhost
+  port: 3306
+  username: root
+  password: 123456789
+  database: platform-demo
+  charset: utf8mb4
+  max_idle_conns: 10
+  max_open_conns: 100
+  max_lifetime: 1h
+
+ai:
+  provider: openai  # openai-compatible API
+  base_url: https://ai-ops-test.inshopline.com/v1
+  token: gpt-5wdsGRIY1VNYrjB30Cax+APHAYv8q60MF+QJBE56q90=
+  model: gpt-oss:120b
+#  base_url: https://ai-ops-test.inshopline.com/v1
+#  token: your-token-here
+#  model: gpt-oss:20b
+  timeout: 300s
+  max_retries: 3
